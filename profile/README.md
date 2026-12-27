@@ -27,7 +27,7 @@ The code in this organization is private. These two programs, which we use every
 | Project | What it does | Latest release |
 |---|---|---|
 | [OpenVidia](https://github.com/er0slab/openvidia) | One local address for all your AI provider keys, with rotation and a dashboard | [v4.0.0](https://github.com/er0slab/openvidia/releases/tag/v4.0.0), 25 Dec |
-| [FS25 Mod Manager](https://github.com/ciroautuori/fs25-mod-manager) | Keeps Farming Simulator 25 mods in order on Linux, without deleting your files | [v1.0.0](https://github.com/ciroautuori/fs25-mod-manager/releases/tag/v1.0.0), 21 Nov |
+| [FS25 Mod Manager](https://github.com/autcir/fs25-mod-manager) | Keeps Farming Simulator 25 mods in order on Linux, without deleting your files | [v1.0.0](https://github.com/autcir/fs25-mod-manager/releases/tag/v1.0.0), 21 Nov |
 
 ## Three homes
 
@@ -35,6 +35,6 @@ The code in this organization is private. These two programs, which we use every
 |---|---|
 | [StudioCentOS](https://github.com/StudioCentOS) | The products and the company |
 | [er0slab](https://github.com/er0slab) | The parts that make er0s |
-| [@ciroautuori](https://github.com/ciroautuori) | Open source and experiments |
+| [@autcir](https://github.com/autcir) | Open source, videos and experiments |
 
 <sub>This page rebuilds itself every morning from GitHub and the live sites. Last time: 27 December 2026. © 2026 StudioCentOS by Ciro Autuori</sub>
