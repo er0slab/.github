@@ -18,7 +18,7 @@ er0s is the operating system of a company: a team of AI agents works, a person d
 
 <img src="./activity.svg" width="100%" alt="Daily commits in er0slab over the last 30 days">
 
-2,732 commits from 27 Nov to 26 Dec. The commits include those of the AI agents and the automatic ones.
+2,498 commits from 27 Nov to 26 Dec. The commits include those of the AI agents and the automatic ones.
 
 ## Open source from the same workshop
 
@@ -26,7 +26,7 @@ The code in this organization is private. These two programs, which we use every
 
 | Project | What it does | Latest release |
 |---|---|---|
-| [OpenVidia](https://github.com/er0slab/openvidia) | One local address for all your AI provider keys, with rotation and a dashboard | [v4.0.0](https://github.com/er0slab/openvidia/releases/tag/v4.0.0), 25 Dec |
+| [OpenVidia](https://github.com/autcir/openvidia-rs) | One local address for all your AI provider keys, with rotation and a dashboard | [v4.0.0](https://github.com/autcir/openvidia-rs/releases/tag/v4.0.0), 25 Dec |
 | [FS25 Mod Manager](https://github.com/autcir/fs25-mod-manager) | Keeps Farming Simulator 25 mods in order on Linux, without deleting your files | [v1.0.0](https://github.com/autcir/fs25-mod-manager/releases/tag/v1.0.0), 21 Nov |
 
 ## Three homes
