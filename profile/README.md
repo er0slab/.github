@@ -18,7 +18,7 @@ er0s is the operating system of a company: a team of AI agents works, a person d
 
 <img src="./activity.svg" width="100%" alt="Daily commits in er0slab over the last 30 days">
 
-612 commits from 26 Nov to 25 Dec. The commits include those of the AI agents and the automatic ones.
+2,732 commits from 27 Nov to 26 Dec. The commits include those of the AI agents and the automatic ones.
 
 ## Open source from the same workshop
 
@@ -26,8 +26,8 @@ The code in this organization is private. These two programs, which we use every
 
 | Project | What it does | Latest release |
 |---|---|---|
-| [Kepler](https://github.com/autcir/kepler) | Give each coding agent its own copy of the project; a second model reviews before you do | [v0.7.0](https://github.com/autcir/kepler/releases/tag/v0.7.0), 23 Dec |
-| [OpenVidia](https://github.com/autcir/openvidia) | One local address for all your AI provider keys, with rotation and a dashboard | [v4.0.0](https://github.com/autcir/openvidia/releases/tag/v4.0.0), 25 Dec |
+| [OpenVidia](https://github.com/er0slab/openvidia) | One local address for all your AI provider keys, with rotation and a dashboard | [v4.0.0](https://github.com/er0slab/openvidia/releases/tag/v4.0.0), 25 Dec |
+| [FS25 Mod Manager](https://github.com/ciroautuori/fs25-mod-manager) | Keeps Farming Simulator 25 mods in order on Linux, without deleting your files | [v1.0.0](https://github.com/ciroautuori/fs25-mod-manager/releases/tag/v1.0.0), 21 Nov |
 
 ## Three homes
 
@@ -35,6 +35,6 @@ The code in this organization is private. These two programs, which we use every
 |---|---|
 | [StudioCentOS](https://github.com/StudioCentOS) | The products and the company |
 | [er0slab](https://github.com/er0slab) | The parts that make er0s |
-| [@autcir](https://github.com/autcir) | Open source, videos and experiments |
+| [@ciroautuori](https://github.com/ciroautuori) | Open source and experiments |
 
-<sub>This page rebuilds itself every morning from GitHub and the live sites. Last time: 26 December 2026. © 2026 StudioCentOS by Ciro Autuori</sub>
+<sub>This page rebuilds itself every morning from GitHub and the live sites. Last time: 27 December 2026. © 2026 StudioCentOS by Ciro Autuori</sub>
