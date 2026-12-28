@@ -18,7 +18,7 @@ er0s is the operating system of a company: a team of AI agents works, a person d
 
 <img src="./activity.svg" width="100%" alt="Daily commits in er0slab over the last 30 days">
 
-2,498 commits from 27 Nov to 26 Dec. The commits include those of the AI agents and the automatic ones.
+3,139 commits from 28 Nov to 27 Dec. The commits include those of the AI agents and the automatic ones.
 
 ## Open source from the same workshop
 
@@ -37,4 +37,4 @@ The code in this organization is private. These two programs, which we use every
 | [er0slab](https://github.com/er0slab) | The parts that make er0s |
 | [@autcir](https://github.com/autcir) | Open source, videos and experiments |
 
-<sub>This page rebuilds itself every morning from GitHub and the live sites. Last time: 27 December 2026. © 2026 StudioCentOS by Ciro Autuori</sub>
+<sub>This page rebuilds itself every morning from GitHub and the live sites. Last time: 28 December 2026. © 2026 StudioCentOS by Ciro Autuori</sub>
