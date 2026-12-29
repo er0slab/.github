@@ -18,7 +18,7 @@ er0s is the operating system of a company: a team of AI agents works, a person d
 
 <img src="./activity.svg" width="100%" alt="Daily commits in er0slab over the last 30 days">
 
-3,165 commits from 29 Nov to 28 Dec. The commits include those of the AI agents and the automatic ones.
+3,175 commits from 29 Nov to 28 Dec. The commits include those of the AI agents and the automatic ones.
 
 ## Open source from the same workshop
 
