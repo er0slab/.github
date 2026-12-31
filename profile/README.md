@@ -18,7 +18,7 @@ er0s is the operating system of a company: a team of AI agents works, a person d
 
 <img src="./activity.svg" width="100%" alt="Daily commits in er0slab over the last 30 days">
 
-12,192 commits from 1 Dec to 30 Dec. The commits include those of the AI agents and the automatic ones.
+12,352 commits from 2 Dec to 31 Dec. The commits include those of the AI agents and the automatic ones.
 
 ## Open source from the same workshop
 
@@ -29,12 +29,13 @@ The code in this organization is private. These two programs, which we use every
 | [OpenVidia](https://github.com/autcir/openvidia-rs) | One local address for all your AI provider keys, with rotation and a dashboard | [v4.0.0](https://github.com/autcir/openvidia-rs/releases/tag/v4.0.0), 25 Dec |
 | [FS25 Mod Manager](https://github.com/autcir/fs25-mod-manager) | Keeps Farming Simulator 25 mods in order on Linux, without deleting your files | [v1.0.0](https://github.com/autcir/fs25-mod-manager/releases/tag/v1.0.0), 21 Nov |
 
-## Three homes
+## Four homes
 
 | Where | What you find |
 |---|---|
-| [StudioCentOS](https://github.com/StudioCentOS) | The products and the company |
+| [StudioCentOS](https://github.com/StudioCentOS) | The company, and er0s for your business |
+| [StudioCentOS Lab](https://github.com/studiocentoslab) | Our own products, films and games |
 | [er0slab](https://github.com/er0slab) | The parts that make er0s |
 | [@autcir](https://github.com/autcir) | Open source, videos and experiments |
 
-<sub>This page rebuilds itself every morning from GitHub and the live sites. Last time: 31 December 2026. © 2026 StudioCentOS by Ciro Autuori</sub>
+<sub>This page rebuilds itself every morning from GitHub and the live sites. Last time: 1 January 2027. © 2026 StudioCentOS by Ciro Autuori</sub>
